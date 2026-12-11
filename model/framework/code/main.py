@@ -42,7 +42,8 @@ def my_model(smiles_list):
     results = []
     for smi in smiles_list:
         mol = Chem.MolFromSmiles(smi)
-        if mol is None:
+        # an empty SMILES parses to a molecule with no atoms: no result, like an invalid one
+        if mol is None or mol.GetNumAtoms() == 0:
             results.append(empty_output)
             continue
         row = [
