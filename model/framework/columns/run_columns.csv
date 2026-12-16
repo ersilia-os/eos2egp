@@ -14,32 +14,32 @@ dialkyl_mercaptopyrimidine,integer,high,Presence of 4-6-dialkyl-2-mercaptopyrimi
 dihydroxy_methylpyrimidine,integer,high,Presence of 2-4-dihydroxy-6-methylpyrimidine chelating substructure
 dihydroxy_alkylpyrimidine,integer,high,Presence of 2-4-dihydroxy-6-alkylpyrimidine chelating substructure (generic)
 adenine,integer,high,Presence of adenine chelating substructure
-aminopurine,integer,high,Presence of aminopurine chelating substructure (generic adenine variant)
-methyl_hydroxypyrimidine,integer,high,Presence of 2-methyl-4-hydroxypyrimidine chelating substructure
-alkyl_hydroxypyrimidine,integer,high,Presence of 2-alkyl-4-hydroxypyrimidine chelating substructure (generic)
+aminopurine,integer,high,"Presence of adenine (6-aminopurine) chelating substructure, free or N9-substituted as in adenosine; 2-aminopurine does not match"
+methyl_hydroxypyrimidine,integer,high,Presence of 2-methyl-4-hydroxypyrimidine chelating substructure that also carries a 6-hydroxy or 6-methyl group
+alkyl_hydroxypyrimidine,integer,high,Presence of 2-alkyl-4-hydroxypyrimidine chelating substructure (generic) that also carries a 6-hydroxy or 6-alkyl group
 3_hydroxypyranone,integer,high,Presence of 3-hydroxy-4H-pyran-4-one (kojic acid type) chelating substructure
-3_hydroxythiopyranone,integer,high,Presence of 3-hydroxy-4H-thiopyran-4-thione chelating substructure
+3_hydroxypyranthione,integer,high,Presence of 3-hydroxy-4H-pyran-4-thione (thiomaltol-type) chelating substructure
 3_hydroxy_2_pyranone,integer,high,Presence of 3-hydroxy-2H-pyran-2-one chelating substructure
 n_hydroxypyridinone,integer,high,Presence of N-hydroxy-2(1H)-pyridinone chelating substructure
 n_hydroxypyridinthione,integer,high,Presence of N-hydroxy-2(1H)-pyridinthione chelating substructure
-3_4_hopo_c2_substituted,integer,high,Presence of C2-substituted 3-hydroxy-4-pyridinone (3-4-HOPO) chelating substructure
-3_2_hopo,integer,high,Presence of 3-hydroxy-2(1H)-pyridinone (3-2-HOPO) chelating substructure with an N-methyl or explicit N-H group
+3_4_hopo_disubstituted,integer,high,"Presence of 1-2-disubstituted 3-hydroxy-4-pyridinone (3-4-HOPO, deferiprone-type) chelating substructure: N-alkyl and C2-substituted"
+3_2_hopo_n_methyl,integer,high,"Presence of N-methyl 3-hydroxy-2(1H)-pyridinone (3-2-HOPO) chelating substructure; also matches N-substituents that carry one H (such as isopropyl or cyclohexyl) and N-OH, not N-H or N-ethyl"
 3_2_hopo_any_n,integer,high,Presence of 3-hydroxy-2(1H)-pyridinone (3-2-HOPO) chelating substructure with N-H or N-substituted ring
 3_4_hopto_disubstituted,integer,high,Presence of disubstituted 3-hydroxy-4-pyridinthione (3-4-HOPTO) chelating substructure
 3_2_hopto,integer,high,Presence of 3-hydroxy-1-methyl-2(1H)-pyridinethione (3-2-HOPTO) chelating substructure
 3_2_hopto_n_substituted,integer,high,Presence of N-alkyl 3-hydroxy-2(1H)-pyridinethione (3-2-HOPTO) chelating substructure
 salicylic_acid,integer,high,Presence of salicylic acid (2-hydroxyphenylcarboxylic acid) chelating substructure
 salicylamide,integer,high,Presence of salicylamide (2-hydroxybenzamide) chelating substructure
-hydroxamic_acid,integer,high,Presence of hydroxamic acid chelating substructure
-n_substituted_hydroxamic_acid,integer,high,Presence of N-substituted hydroxamic acid chelating substructure
+hydroxamic_acid,integer,high,Presence of hydroxamic acid chelating substructure with an alkyl acyl group; aryl (benzohydroxamic) and vinyl (acrylohydroxamic) acids do not match
+hydroxamic_acid_any_n,integer,high,Presence of hydroxamic acid chelating substructure with N-H or N-substituted nitrogen
 pyrrole_2_carboxylic_acid,integer,high,Presence of pyrrole-2-carboxylic acid (N-H) chelating substructure
 pyrrole_2_carboxylic_acid_any_n,integer,high,Presence of pyrrole-2-carboxylic acid chelating substructure with N-H or N-substituted ring
 bis_picolylamine,integer,high,Presence of bis(2-pyridylmethyl)amine chelating substructure
-n_alkyl_bis_picolylamine,integer,high,Presence of N-alkyl bis(2-pyridylmethyl)amine chelating substructure
+bis_picolylamine_any_n,integer,high,Presence of bis(2-pyridylmethyl)amine chelating substructure with N-H or N-alkyl central nitrogen
 tacn,integer,high,Presence of 1-4-7-triazacyclononane (TACN) chelating substructure
-n_substituted_tacn,integer,high,Presence of N-substituted 1-4-7-triazacyclononane (TACN) chelating substructure
+tacn_any_n,integer,high,Presence of 1-4-7-triazacyclononane (TACN) chelating substructure with N-H or N-substituted ring nitrogens
 hydroxynaphthoquinone,integer,high,Presence of 2-hydroxy-1-4-naphthoquinone (lawsone type) chelating substructure
-bipyridyl_diol,integer,high,Presence of 2-2-bipyridyl diol chelating substructure
+bipyridine_dimethanol,integer,high,Presence of 2-2'-bipyridine-4-4'-dimethanol (bis(hydroxymethyl)bipyridine) chelating substructure
 phenanthroline,integer,high,Presence of 1-10-phenanthroline chelating substructure
 catechol,integer,high,Presence of catechol (1-2-dihydroxybenzene) chelating substructure
 catechol_ether,integer,high,Presence of catechol mono-ether chelating substructure
@@ -50,8 +50,8 @@ naphthalene_2_3_diol,integer,high,Presence of naphthalene-2-3-diol chelating sub
 2_3_dihydroxybenzoic_acid,integer,high,Presence of 2-3-dihydroxybenzoic acid chelating substructure
 2_hydroxyphenylbenzoxazole,integer,high,Presence of 2-(2-hydroxyphenyl)benzoxazole chelating substructure
 2_hydroxyphenylbenzothiazole,integer,high,Presence of 2-(2-hydroxyphenyl)benzothiazole chelating substructure
-sulfonamide,integer,high,Presence of arylsulfonamide chelating substructure
+4_methylbenzenesulfonamide,integer,high,Presence of 4-methylbenzenesulfonamide (p-toluenesulfonamide) chelating substructure
 4_alkylbenzenesulfonamide,integer,high,Presence of 4-alkylbenzenesulfonamide (primary sulfonamide) chelating substructure
-beta_diketone,integer,high,Presence of beta-diketone (1-3-diketone) chelating substructure
-beta_diketone_generic,integer,high,Presence of beta-diketone generic (acetylacetone-type) chelating substructure
+beta_diketone_3_substituted,integer,high,"Presence of 3-substituted beta-diketone (1-3-diketone) chelating substructure: the central carbon keeps one H and carries an alkyl, Cl, OH or NHR group; acetylacetone itself does not match"
+beta_diketone_generic,integer,high,Presence of beta-diketone (acetylacetone-type) chelating substructure in the keto form with alkyl ketones on both sides; aryl ketones and the enol form do not match
 n_hits,integer,high,Total number of chelating substructures matched out of 55
