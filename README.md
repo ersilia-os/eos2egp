@@ -3,7 +3,7 @@
 Checks a molecule against 55 SMARTS patterns describing chelating groups that bind metal ions, among them picolinic acids, hydroxyquinolines, hydroxypyrimidines, hydroxypyranones, HOPO and HOPTO derivatives, salicylic acids, catechols, sulfonamides and beta-diketones, and returns a flag for each plus a total count. The patterns codify the chelator fragment libraries of Agrawal and colleagues, screened against three matrix metalloproteinases and anthrax lethal factor, and ship with ChemFH as a frequent-hitter alert. Matching is substructural and does not prove chelation occurs in an assay.
 
 This model was incorporated on 2026-06-02.
-Last packaged on 2026-06-04.
+Last packaged on 2026-12-16.
 
 ## Information
 ### Identifiers
@@ -52,12 +52,12 @@ _10 of 56 columns are shown_
 ### Resource Consumption
 - **Model Size (Mb):** `1`
 - **Environment Size (Mb):** `521`
-- **Image Size (Mb):** `529.91`
+- **Image Size (Mb):** `185.83`
 
 **Computational Performance (seconds):**
-- 10 inputs: `27.19`
-- 100 inputs: `19.11`
-- 10000 inputs: `33.42`
+- 10 inputs: `28.23`
+- 100 inputs: `17.16`
+- 10000 inputs: `27.73`
 
 ### References
 - **Source Code**: [https://github.com/antwiser/ChemFH](https://github.com/antwiser/ChemFH)
