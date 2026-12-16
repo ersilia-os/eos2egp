@@ -31,11 +31,11 @@ Below are the **Output Columns** of the model:
 |------|------|-----------|-------------|
 | picolinic_acid | integer | high | Presence of picolinic acid (pyridine-2-carboxylic acid) chelating substructure |
 | picolinic_acid_n_oxide | integer | high | Presence of picolinic acid N-oxide chelating substructure |
-| 8_hydroxyquinoline | integer | high | Presence of 8-hydroxyquinoline chelating substructure |
-| 8_hydroxy_5_azaquinoline | integer | high | Presence of 8-hydroxy-5-azaquinoline chelating substructure |
-| hydroxyquinoline | integer | high | Presence of hydroxyquinoline (non-8-position) chelating substructure |
-| 2_mercaptoquinoline | integer | high | Presence of 2-mercaptoquinoline (thiol quinoline) chelating substructure |
-| quinoline_2_carboxylic_acid | integer | high | Presence of quinoline-2-carboxylic acid chelating substructure |
+| 2_hydroxyquinoline | integer | high | Presence of 2-hydroxyquinoline (quinolin-2-ol) substructure with the OH next to the ring N |
+| 8_hydroxyquinoline_n_oxide | integer | high | Presence of 8-hydroxyquinoline N-oxide chelating substructure |
+| 8_hydroxyquinoline | integer | high | Presence of 8-hydroxyquinoline (8-quinolinol) chelating substructure as in clioquinol (also matches its N-oxide) |
+| 8_mercaptoquinoline | integer | high | Presence of 8-mercaptoquinoline (quinoline-8-thiol) chelating substructure |
+| quinoline_8_carboxylic_acid | integer | high | Presence of quinoline-8-carboxylic acid chelating substructure |
 | diaminohydroxypyrimidine | integer | high | Presence of 2-4-diaminopyrimidine-6-ol chelating substructure |
 | mercapto_hydroxypyrimidine | integer | high | Presence of 2-mercapto-4-hydroxypyrimidine chelating substructure |
 | hydroxy_mercaptopyrimidine | integer | high | Presence of 2-hydroxy-4-mercaptopyrimidine chelating substructure |
