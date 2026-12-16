@@ -47,7 +47,7 @@ Docker Architecture:
   - ARM64
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos2egp_v1.sif
 Model Size: 1.0
-Environment Size: 514.0
+Environment Size: 521.0
 Image Size: 529.91
 Computational Performance 1: 27.19
 Computational Performance 2: 19.98
