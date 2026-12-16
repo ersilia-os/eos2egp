@@ -38,7 +38,7 @@ Source Code: https://github.com/antwiser/ChemFH
 License: MIT
 Contributor: GemmaTuron
 Incorporation Date: '2026-06-02'
-Last Packaging Date: '2026-06-04'
+Last Packaging Date: '2026-12-16'
 Release: v1.0.2
 S3: https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2egp.zip
 DockerHub: https://hub.docker.com/r/ersiliaos/eos2egp
@@ -48,9 +48,9 @@ Docker Architecture:
 Apptainer: https://models-sif.s3.eu-north-1.amazonaws.com/eos2egp_v1.sif
 Model Size: 1.0
 Environment Size: 521.0
-Image Size: 529.91
-Computational Performance 1: 27.19
-Computational Performance 2: 19.98
-Computational Performance 3: 19.11
-Computational Performance 4: 20.89
-Computational Performance 5: 33.42
+Image Size: 185.83
+Computational Performance 1: 28.23
+Computational Performance 2: 17.1
+Computational Performance 3: 17.16
+Computational Performance 4: 20.07
+Computational Performance 5: 27.73
