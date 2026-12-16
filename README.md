@@ -47,7 +47,7 @@ _10 of 56 columns are shown_
 - **DockerHub**: [https://hub.docker.com/r/ersiliaos/eos2egp](https://hub.docker.com/r/ersiliaos/eos2egp)
 - **Docker Architecture:** `AMD64`, `ARM64`
 - **S3 Storage**: [https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2egp.zip](https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2egp.zip)
-- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos2egp_v1.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos2egp_v1.sif)
+- **Apptainer**: [https://models-sif.s3.eu-north-1.amazonaws.com/eos2egp_v2.sif](https://models-sif.s3.eu-north-1.amazonaws.com/eos2egp_v2.sif)
 
 ### Resource Consumption
 - **Model Size (Mb):** `1`
